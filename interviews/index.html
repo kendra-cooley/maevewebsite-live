@@ -98,41 +98,46 @@
   "inLanguage": "en-US",
   "mainEntity": {
     "@type": "ItemList",
-    "numberOfItems": 7,
+    "numberOfItems": 8,
     "itemListOrder": "https://schema.org/ItemListOrderDescending",
     "itemListElement": [{
         "@type": "ListItem",
         "position": 1,
+        "name": "Ellie Mende — Dream Bigger",
+        "url": "https://maevesecurity.com/interviews/ellie-mende/"
+      },{
+        "@type": "ListItem",
+        "position": 2,
         "name": "Amanda Ehrhart — Professional Skepticism",
         "url": "https://maevesecurity.com/interviews/amanda-ehrhart/"
       },{
         "@type": "ListItem",
-        "position": 2,
+        "position": 3,
         "name": "Cheryl Biswas, Deborah Turner-Chappell & Bee Mallory — Live at Hackfest",
         "url": "https://maevesecurity.com/interviews/hackfest-live-2026/"
       },{
         "@type": "ListItem",
-        "position": 3,
+        "position": 4,
         "name": "Michelle Croak — Like Who You Become at Work",
         "url": "https://maevesecurity.com/interviews/michelle-croak/"
       },{
         "@type": "ListItem",
-        "position": 4,
+        "position": 5,
         "name": "Clea Ostendorf — The Human in the Loop",
         "url": "https://maevesecurity.com/interviews/clea-ostendorf/"
       },{
         "@type": "ListItem",
-        "position": 5,
+        "position": 6,
         "name": "Coleen Coolidge — Insights from a Recovering CISO",
         "url": "https://maevesecurity.com/interviews/coleen-coolidge/"
       },{
         "@type": "ListItem",
-        "position": 6,
+        "position": 7,
         "name": "Dawn Butler — From Soldering Circuits to Cybersecurity Governance",
         "url": "https://maevesecurity.com/interviews/dawn-butler/"
       },{
         "@type": "ListItem",
-        "position": 7,
+        "position": 8,
         "name": "Cheryl Biswas — From Political Science to Threat Intelligence",
         "url": "https://maevesecurity.com/interviews/cheryl-biswas/"
       }]
@@ -158,7 +163,7 @@
 </script><link rel="preload" href="/assets/fonts/space-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/space-mono-400-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/main.css?v=1794593405">
+<link rel="stylesheet" href="/assets/css/main.css?v=1794926164">
 
 <script defer src="https://analytics.hexius.org/script.js" data-website-id="cc95107e-2d00-4e58-a12e-d779e85493e5"></script>
 
@@ -534,19 +539,128 @@
 
 
   <main id="main" class="shell__main" tabindex="-1">
-    <div class="wrap archive">
+    <div class="wrap archive eps">
       <p class="article__back"><a class="btn btn--ghost btn--sm" href="/">← BACK TO MAEVE</a></p>
 
-      <header class="archive__head">
+      <header class="archive__head eps__head">
         <p class="eyebrow">THE PODCAST</p>
         <h1 class="archive__title">Every episode</h1>
-        <p class="archive__lead">Long, honest conversations with the women shaping cybersecurity and technology — the pivots, the setbacks, and the choices that made the career. Each one is a full episode on YouTube.</p>
+        <p class="archive__lead">Honest conversations with the women shaping cybersecurity and technology. Pick a show, or search every episode by guest or subject.</p>
       </header>
 
-      
-        <div class="cards">
+      <section class="ep-shows" aria-label="The shows">
+        <ul class="ep-shows__list">
+          <li>
+              <button class="ep-show ep-show--spotlight" type="button" data-ep-show="spotlight" aria-pressed="false" aria-controls="episodes">
+                <span class="ep-show__top">
+                  <span class="ep-show__num" aria-hidden="true">01</span>
+                  <span class="ep-show__kicker">CAREER STORIES</span>
+                </span>
+                <span class="ep-show__name">Spotlight</span>
+                <span class="ep-show__blurb">The full story of how she got here: the pivots, the setbacks, and the choices that shaped her career.</span>
+                <span class="ep-show__foot"><span class="ep-show__count">7 EPISODES</span><span class="ep-show__next" data-until="2027-01-13">SEASON 2 STARTS JANUARY 13</span></span>
+              </button>
+            </li>
+          <li>
+              <button class="ep-show ep-show--topics" type="button" data-ep-show="topics" aria-pressed="false" aria-controls="episodes">
+                <span class="ep-show__top">
+                  <span class="ep-show__num" aria-hidden="true">02</span>
+                  <span class="ep-show__kicker">ONE SUBJECT, IN DEPTH</span>
+                </span>
+                <span class="ep-show__name">Topics</span>
+                <span class="ep-show__blurb">A deep dive into one security or technology subject with a woman who works in it every day.</span>
+                <span class="ep-show__foot"><span class="ep-show__next" data-until="2027-01-20">SEASON 1 STARTS JANUARY 20</span></span>
+              </button>
+            </li>
+          <li>
+              <button class="ep-show ep-show--bonus" type="button" data-ep-show="bonus" aria-pressed="false" aria-controls="episodes">
+                <span class="ep-show__top">
+                  <span class="ep-show__num" aria-hidden="true">03</span>
+                  <span class="ep-show__kicker">PANELS, WORKSHOPS & MORE</span>
+                </span>
+                <span class="ep-show__name">Bonus</span>
+                <span class="ep-show__blurb">Conference panels, workshops, live recordings, and conversations that don't fit the regular format.</span>
+                <span class="ep-show__foot"><span class="ep-show__count">1 EPISODE</span></span>
+              </button>
+            </li>
           
-            <a class="card" href="/interviews/amanda-ehrhart/"
+        </ul>
+      </section><form class="ep-filters" role="search" aria-label="Search episodes" data-ep-filters hidden>
+        <div class="ep-filters__row">
+          <label class="visually-hidden" for="ep-q">Search episodes</label>
+          <input class="ep-input" id="ep-q" name="q" type="search" placeholder="Search by guest or subject" autocomplete="off" data-ep-q>
+        </div>
+
+        <div class="ep-filters__row ep-filters__row--controls">
+          <fieldset class="ep-tabs">
+            <legend class="visually-hidden">The shows</legend>
+            <label class="ep-tab"><input type="radio" name="show" value="" checked data-ep-tab><span>All shows</span></label>
+            
+              <label class="ep-tab"><input type="radio" name="show" value="spotlight" data-ep-tab><span>Spotlight</span></label>
+            
+              <label class="ep-tab"><input type="radio" name="show" value="topics" data-ep-tab><span>Topics</span></label>
+            
+              <label class="ep-tab"><input type="radio" name="show" value="bonus" data-ep-tab><span>Bonus</span></label>
+            
+          </fieldset>
+
+          <div class="ep-selects">
+            
+              <label class="ep-select">
+                <span class="ep-select__label">FORMAT</span>
+                <select name="format" data-ep-format>
+                  <option value="">Any format</option>
+                  <option value="live-panel">Live panel</option>
+                </select>
+              </label>
+            
+            <label class="ep-select">
+              <span class="ep-select__label">ORDER</span>
+              <select name="sort" data-ep-sort>
+                <option value="">Newest first</option>
+                <option value="oldest">Oldest first</option>
+              </select>
+            </label>
+          </div>
+        </div>
+
+        <div class="ep-filters__foot">
+          <p class="ep-count" aria-live="polite" data-ep-count data-template="{shown} OF {total} EPISODES"></p>
+          <button class="ep-clear" type="reset" data-ep-clear>CLEAR FILTERS</button>
+        </div>
+      </form>
+
+      
+        <div class="cards eps__grid" id="episodes" data-ep-grid>
+          <div class="ep-cell" data-ep-item
+                 data-show="spotlight"
+                 data-format=""
+                 data-date="2026-11-18T00:00:00"
+                 data-search="ellie mende ellie mende — dream bigger ellie mende planned on medical school until a security internship changed everything. now a senior director of information security, she shares how she grew from intern to leader, why being right isn&#39;t enough without trust, what a career coach taught her about burnout, and why more women should dream bigger. you can be right about what you&#39;re telling someone to do, but not be effective. spotlight in this episode from pre-med to a soc 2 internship with nine managers being the air traffic controller between technical teams and the business protecting her grandmother’s data, and what it taught her why being right isn’t the same as being effective protecting the asset: burnout, coaching and taking care of yourself raising her hand for a sox program with no accounting background the only woman in a room of 50 cisos, and bringing other women up dream bigger: applying at 70%, and why it’s a numbers game “if you meet most of the requirements, apply for the job.”">
+              <a class="card" href="/interviews/ellie-mende/"
+   aria-labelledby="ep-ellie-mende-name">
+  <div class="card__media">
+    <picture>
+        <source srcset="/assets/img/voices/ellie-mende.webp" type="image/webp">
+        <img class="card__img" src="/assets/img/voices/ellie-mende.webp" alt="Maeve Security Podcast episode 07 — Ellie Mende, Dream Bigger" loading="lazy" decoding="async" width="580" height="725">
+      </picture>
+    
+    <span class="card__scrim" aria-hidden="true"></span><span class="card__tag">SPOTLIGHT 07</span>
+  </div>
+  <div class="card__body">
+    <h2 class="card__name" id="ep-ellie-mende-name">Ellie Mende</h2>
+    <p class="card__quote">&ldquo;You can be right about what you're telling someone to do, but not be effective.&rdquo;</p>
+    <span class="card__cta">WATCH THE EPISODE →</span>
+  </div>
+</a>
+
+            </div>
+          <div class="ep-cell" data-ep-item
+                 data-show="spotlight"
+                 data-format=""
+                 data-date="2026-11-11T00:00:00"
+                 data-search="amanda ehrhart amanda ehrhart — professional skepticism it auditor amanda ehrhart on finding cybersecurity through a digital forensics elective, why professional skepticism sits at the heart of audit, speaking your stakeholders&#39; language, deciding where to sit as the only woman in the room, and why the industry has to keep creating entry-level roles. i go in and i audit the people, the processes and the technology to make sure that what they say they do, they actually do. spotlight in this episode amanda’s path from computational math to a digital forensics elective she took because “why not?” moving from soc 2 consulting into it audit, and why she loves professional skepticism delivering hard findings by speaking your stakeholders’ language explaining it audit in one sentence being the only woman in the room, and deciding where to sit so you’re heard why grc needs more entry-level roles, and the gap ai could leave behind her advice for newcomers: build a community from day one contributing to the aiuc-1 consortium’s “after mythos” white paper “you’re not trying to attack them. at the end of the day, we all have the same goal of securing that organization.”">
+              <a class="card" href="/interviews/amanda-ehrhart/"
    aria-labelledby="ep-amanda-ehrhart-name">
   <div class="card__media">
     <picture>
@@ -554,7 +668,7 @@
         <img class="card__img" src="/assets/img/voices/amanda-ehrhart.webp" alt="Maeve Security Podcast episode 06 — Amanda Ehrhart, Professional Skepticism" loading="lazy" decoding="async" width="580" height="725">
       </picture>
     
-    <span class="card__scrim" aria-hidden="true"></span><span class="card__tag">EPISODE 06</span>
+    <span class="card__scrim" aria-hidden="true"></span><span class="card__tag">SPOTLIGHT 06</span>
   </div>
   <div class="card__body">
     <h2 class="card__name" id="ep-amanda-ehrhart-name">Amanda Ehrhart</h2>
@@ -563,8 +677,13 @@
   </div>
 </a>
 
-          
-            <a class="card" href="/interviews/hackfest-live-2026/"
+            </div>
+          <div class="ep-cell" data-ep-item
+                 data-show="bonus"
+                 data-format="live-panel"
+                 data-date="2026-11-02T00:00:00"
+                 data-search="cheryl biswas, deborah turner-chappell &amp; bee mallory cheryl biswas, deborah turner-chappell &amp; bee mallory — live at hackfest recorded live at hackfest in quebec city, kendra sits down with cheryl biswas, deborah turner-chappell and bee mallory to talk about first conferences, finding your people, and what it&#39;s really like to be a woman at a security conference. plus hot takes on phishing simulations, security awareness month and ai. a lot of the time we say, oh, you sound like an ai. no, the ai sounds like us. it was made off of us. bonus live panel in this episode first conferences: circle city con, bsides ottawa, and a bsides toronto keynote given in high school feeling like you belong, and the people who made the difference two hackfest 2026 talks: arctic sovereignty, and data bullshit and post-truth how maeve started on the hackfest floor two years ago being mistaken for a plus one, asked “why are you here?”, or overlooked as a mature woman what conference organizers get wrong: manels, invisible policies and incident response hot takes on phishing simulations, security awareness month and ai lightning round, plus where to find each guest “it is the tool. don’t be the tool.”">
+              <a class="card" href="/interviews/hackfest-live-2026/"
    aria-labelledby="ep-hackfest-live-2026-name">
   <div class="card__media">
     <picture>
@@ -581,8 +700,13 @@
   </div>
 </a>
 
-          
-            <a class="card" href="/interviews/michelle-croak/"
+            </div>
+          <div class="ep-cell" data-ep-item
+                 data-show="spotlight"
+                 data-format=""
+                 data-date="2026-10-20T00:00:00"
+                 data-search="michelle croak michelle croak — like who you become at work independent grc consultant michelle croak on why her work is really about people: stumbling into it general controls, going independent, how reading fiction made her a better risk manager, being the only woman in the room, and why you should like who you become at work. i think it&#39;s not only if you like it, you should do it, but you should also like the version of you that comes out when you do it. spotlight in this episode michelle’s path from a tiny college risk management major to realizing “this is just how my brain works” building an it general controls program from scratch, starting with a quick google why grc is people management when zero of the people report to you going from in-house to independent consulting, and the art of the possible how reading fiction made her more empathetic with difficult stakeholders her crisc prep course on cybrary, and why ai won’t replace the people who get eight stakeholders to agree being the only woman in the room, and staying yourself through it her advice for newcomers: like the version of you that comes out at work “being a woman in the field is not easy, but it’s necessary.”">
+              <a class="card" href="/interviews/michelle-croak/"
    aria-labelledby="ep-michelle-croak-name">
   <div class="card__media">
     <picture>
@@ -590,7 +714,7 @@
         <img class="card__img" src="/assets/img/voices/michelle-croak.webp" alt="Maeve Security Podcast episode 05 — Michelle Croak, Like Who You Become at Work" loading="lazy" decoding="async" width="580" height="725">
       </picture>
     
-    <span class="card__scrim" aria-hidden="true"></span><span class="card__tag">EPISODE 05</span>
+    <span class="card__scrim" aria-hidden="true"></span><span class="card__tag">SPOTLIGHT 05</span>
   </div>
   <div class="card__body">
     <h2 class="card__name" id="ep-michelle-croak-name">Michelle Croak</h2>
@@ -599,8 +723,13 @@
   </div>
 </a>
 
-          
-            <a class="card" href="/interviews/clea-ostendorf/"
+            </div>
+          <div class="ep-cell" data-ep-item
+                 data-show="spotlight"
+                 data-format=""
+                 data-date="2026-09-29T00:00:00"
+                 data-search="clea ostendorf clea ostendorf — the human in the loop in this episode of the maeve security podcast, kendra sits down with clea ostendorf, co-founder and ceo of wolfpack security, to talk about her winding path from tech staffing into cybersecurity and the leap of faith it took to build her own company. clea gets candid about balancing founder life with family and friendships, why &quot;human in the loop&quot; matters more than ever in the age of ai, and what it&#39;s really like navigating an industry that doesn&#39;t always take you seriously at first. it&#39;s a conversation about resilience, expertise, and leaning into whatever skills make you, you. i always thought you had to be incredibly technical to succeed in this space. the more i learn, the more i believe it&#39;s not the vertical you need to think about — it&#39;s the underlying skills. spotlight in this episode clea’s winding road from tech staffing into cybersecurity the leap of faith behind co-founding wolfpack security balancing founder life, family, and friendships why “human in the loop” matters more than ever in the age of ai being underestimated as a woman in tech — and what’s changed her best advice for anyone starting out in cyber “whatever your skill set is, lean into it”">
+              <a class="card" href="/interviews/clea-ostendorf/"
    aria-labelledby="ep-clea-ostendorf-name">
   <div class="card__media">
     <picture>
@@ -608,7 +737,7 @@
         <img class="card__img" src="/assets/img/voices/clea-ostendorf.webp" alt="Maeve Security Podcast episode 04 — Clea Ostendorf, The Human in the Loop" loading="lazy" decoding="async" width="580" height="725">
       </picture>
     
-    <span class="card__scrim" aria-hidden="true"></span><span class="card__tag">EPISODE 04</span>
+    <span class="card__scrim" aria-hidden="true"></span><span class="card__tag">SPOTLIGHT 04</span>
   </div>
   <div class="card__body">
     <h2 class="card__name" id="ep-clea-ostendorf-name">Clea Ostendorf</h2>
@@ -617,8 +746,13 @@
   </div>
 </a>
 
-          
-            <a class="card" href="/interviews/coleen-coolidge/"
+            </div>
+          <div class="ep-cell" data-ep-item
+                 data-show="spotlight"
+                 data-format=""
+                 data-date="2026-08-24T08:00:00"
+                 data-search="coleen coolidge coleen coolidge — insights from a recovering ciso two-time ciso coleen coolidge joins maeve to share how she stumbled into cybersecurity while analyzing mortgage data, and how a mentor changed her path. she talks candid ciso life, burnout, women in security, unexpected allies in sales teams, and why the best security programs are true team sports. if i cared the most, i would make sure that it got done correctly. spotlight in this episode coleen’s accidental entry into security through a mortgage-data project and a mentor named ian life as a two-time ciso: organizational awareness, advocacy, and “day-to-day politicking” “retiring” from security — and getting pulled right back in as a field ciso her people-first philosophy: why security is ultimately about relationships, not just technical skill unwinding through security padel, running, and pushing outside her comfort zone the philosophy that great security programs are a team sport, with every discipline rowing together what outsiders misunderstand about security’s real job as risk finder and risk mitigator the unexpected, powerful partnership between security and sales teams reflections on being a woman in cybersecurity over the last 20+ years “security really is about people.”">
+              <a class="card" href="/interviews/coleen-coolidge/"
    aria-labelledby="ep-coleen-coolidge-name">
   <div class="card__media">
     <picture>
@@ -626,7 +760,7 @@
         <img class="card__img" src="/assets/img/voices/coleen-coolidge.webp" alt="Maeve Security Podcast episode 03 — Coleen Coolidge, Insights from a Recovering CISO" loading="lazy" decoding="async" width="580" height="725">
       </picture>
     
-    <span class="card__scrim" aria-hidden="true"></span><span class="card__tag">EPISODE 03</span>
+    <span class="card__scrim" aria-hidden="true"></span><span class="card__tag">SPOTLIGHT 03</span>
   </div>
   <div class="card__body">
     <h2 class="card__name" id="ep-coleen-coolidge-name">Coleen Coolidge</h2>
@@ -635,8 +769,13 @@
   </div>
 </a>
 
-          
-            <a class="card" href="/interviews/dawn-butler/"
+            </div>
+          <div class="ep-cell" data-ep-item
+                 data-show="spotlight"
+                 data-format=""
+                 data-date="2026-08-24T07:00:00"
+                 data-search="dawn butler dawn butler — from soldering circuits to cybersecurity governance dawn butler, longtime citi cybersecurity leader and host of the podcast bytes, bits, and brilliance, joins maeve to share her path from soldering circuits to cybersecurity governance. she opens up about burnout, layoffs, therapy, and rediscovering herself beyond work, plus hard-won advice on visibility, leadership, and representation in tech. you are brilliant, but no one knows you. spotlight in this episode dawn’s winding path from electrical engineering and software development into cybersecurity governance teaching herself new skills on the fly — including learning oracle databases in a single intense weekend her first physical burnout, tendinitis, and the toll of years of overwork getting laid off in 2024 while on medical leave, and the emotional unraveling that followed “from pause to power,” her healing circle for women navigating unemployment and career transitions rediscovering identity beyond “work dawn” — meditation, reading, prayer, and travel as coping tools a proud leadership moment: building “the little team that could” and empowering the women on it her core career advice: the importance of visibility, even for introverts the ongoing need for greater representation of women and people of color in cybersecurity “come on out, be visible.”">
+              <a class="card" href="/interviews/dawn-butler/"
    aria-labelledby="ep-dawn-butler-name">
   <div class="card__media">
     <picture>
@@ -644,7 +783,7 @@
         <img class="card__img" src="/assets/img/voices/dawn-butler.webp" alt="Maeve Security Podcast episode 02 — Dawn Butler — From Soldering Circuits to Cybersecurity Governance" loading="lazy" decoding="async" width="580" height="725">
       </picture>
     
-    <span class="card__scrim" aria-hidden="true"></span><span class="card__tag">EPISODE 02</span>
+    <span class="card__scrim" aria-hidden="true"></span><span class="card__tag">SPOTLIGHT 02</span>
   </div>
   <div class="card__body">
     <h2 class="card__name" id="ep-dawn-butler-name">Dawn Butler</h2>
@@ -653,8 +792,13 @@
   </div>
 </a>
 
-          
-            <a class="card" href="/interviews/cheryl-biswas/"
+            </div>
+          <div class="ep-cell" data-ep-item
+                 data-show="spotlight"
+                 data-format=""
+                 data-date="2026-08-24T06:00:00"
+                 data-search="cheryl biswas cheryl biswas — from political science to threat intelligence in the inaugural episode of the maeve security podcast, threat intelligence researcher cheryl biswas shares her unconventional path from political science into cybersecurity. she opens up about burnout, mentorship, and community, and dives into her passion projects on critical infrastructure and arctic cybersecurity sovereignty for canada. if you could solve a problem because you are willing to try something and learn it, it&#39;s gonna take you places. don&#39;t shut that out — go for it. you have no idea what you could unearth with that. spotlight in this episode cheryl’s unconventional path into cybersecurity — from a political science degree to teaching herself tech, starting at the help desk being told early on she “couldn’t” learn computers, and proving that wrong her work today in threat intelligence: tracking apts, ransomware, botnets, and software supply chain risk navigating a layoff, and lessons on resilience, burnout, and believing in yourself the importance of community, mentorship, and conference speaking in building a security career work-life balance, burnout recovery, and the danger of isolation in the industry her passion projects on critical infrastructure resilience and arctic cybersecurity sovereignty for canada her role with the diana initiative supporting women and underrepresented groups in cybersecurity “if i could do this, you can do this.”">
+              <a class="card" href="/interviews/cheryl-biswas/"
    aria-labelledby="ep-cheryl-biswas-name">
   <div class="card__media">
     <picture>
@@ -662,7 +806,7 @@
         <img class="card__img" src="/assets/img/voices/cheryl-biswas.webp" alt="Maeve Security Podcast episode 01 — Cheryl Biswas, From Political Science to Threat Intelligence" loading="lazy" decoding="async" width="580" height="725">
       </picture>
     
-    <span class="card__scrim" aria-hidden="true"></span><span class="card__tag">EPISODE 01</span>
+    <span class="card__scrim" aria-hidden="true"></span><span class="card__tag">SPOTLIGHT 01</span>
   </div>
   <div class="card__body">
     <h2 class="card__name" id="ep-cheryl-biswas-name">Cheryl Biswas</h2>
@@ -671,8 +815,19 @@
   </div>
 </a>
 
+            </div>
           
         </div>
+
+        <p class="ep-empty" data-ep-empty hidden>No episodes match that search yet. Try another name or subject, or clear the filters.</p>
+        
+            <div class="ep-soon" data-ep-soon="topics" hidden>
+              <p class="ep-soon__text">Season 1 of Topics starts January 20. Subscribe on YouTube to catch the first episodes as they land.</p>
+              <a class="btn btn--ghost btn--sm" href="https://www.youtube.com/@maevesecurity" target="_blank" rel="noopener">SUBSCRIBE ON YOUTUBE →</a>
+            </div>
+          
+        
+        
       <p class="article__foot"><a class="btn btn--ghost btn--sm" href="/">← BACK TO MAEVE</a></p>
     </div>
   </main>
@@ -704,6 +859,7 @@
 </footer>
 
 </div>
+<script src="/assets/js/episodes.js" defer></script>
 
 </body>
 </html>
